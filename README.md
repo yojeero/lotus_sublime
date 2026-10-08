@@ -9,5 +9,5 @@ Install using Package Control
 
 - Enter `Package Control: Install Package`
 - Search for `Lotus Color Scheme`
-- Activating the Alpen Color Scheme
+- Activating the Lotus Color Scheme
 - Preferences > Color Scheme > select > `Lotus`
