@@ -1,6 +1,6 @@
 <img src="img/lotus.jpg" width="100%">
 
-`Lotus` Sublime.   
+# `Lotus` Sublime.   
 
 > [!NOTE]
 > 📝 Sublime Text - the dark color scheme.   
