@@ -1,6 +1,6 @@
 <img src="img/lotus.jpg" width="100%">
 
-<img src="https://img.shields.io/badge/Lotus-7678ed?style=for-the-badge" width="40%" alt="Lotus">   
+`Lotus` Sublime.   
 
 > [!NOTE]
 > 📝 Sublime Text - the dark color scheme.   
